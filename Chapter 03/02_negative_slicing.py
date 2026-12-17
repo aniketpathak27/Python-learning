@@ -1,0 +1,9 @@
+name = "Aniket"  # positive starts from 0 left to right and from -1 from right to left
+
+print(name[0:3])
+
+print(name[-4:-1])
+
+print(name[:4]) # is same as print(name[0:4])
+print(name[1:]) # is same as print(name[1:6])
+print(name[1:6])
